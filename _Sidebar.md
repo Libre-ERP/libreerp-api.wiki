@@ -7,7 +7,6 @@
 
 ### Docs
 - [Installation](Installation)
-- [Configuration](Configuration)
 - [Endpoints](Endpoints)
 - [Architecture](Architecture)
 - [Testing](Testing)
